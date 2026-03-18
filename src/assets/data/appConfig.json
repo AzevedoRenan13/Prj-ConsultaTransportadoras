@@ -1,0 +1,6 @@
+{
+    "name": "prj-consulta-transportadoras",
+    "version": "1.0.0",
+    "productline": "Protheus",
+    "api_baseUrl": "http://127.0.0.1:8085/rest"
+}
